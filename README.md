@@ -1,6 +1,6 @@
 # BotTrader – API based BackTest
 
-An execution-focused crypto trading bot for **Coinbase Advanced Trade** that blends **trend-following entries** with a **band scalper overlay**, adaptive **maker→taker routing**, and a **graduated risk cooldown**.  
+An execution-focused crypto trading bot for **Coinbase Advanced APIs** that blends **trend-following entries** with a **band scalper overlay**, adaptive **maker→taker routing**, and a **graduated risk cooldown**.  
 It runs on closed-bar cadence (e.g., 5-minute) with a live ticker and order-book snapshot to manage stops and exits.
 
 ---
